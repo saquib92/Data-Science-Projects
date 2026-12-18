@@ -25,7 +25,7 @@ Start with the Python basics folder if you want to follow the introductory exerc
 
 This repository currently demonstrates learning exercises and an introductory data-cleaning project. It should not be interpreted as a collection of advanced or production-ready Data Science systems.
 
-The data-cleaning notebook currently returns before its duplicate-page cleanup section, so that step is not executed by the function as written. This is a known improvement item.
+The data-cleaning notebook has been updated so duplicate-page cleanup runs before the function returns. Friend de-duplication also preserves the original order. The previous cell output was cleared; rerun the notebook to generate fresh output from the corrected code.
 
 ## Planned improvements
 
