@@ -1,36 +1,44 @@
 # Data Science Projects
 
-A learning and project repository documenting my work in Python and Data Science, including programming fundamentals, analytical exercises and an applied JSON data-cleaning exercise.
+A learning repository covering Python fundamentals and introductory data-cleaning and data-analysis exercises.
 
-## Repository structure
+## Repository Structure
 
-| Folder | Contents |
+| Path | Contents |
 |---|---|
-| [Python basics](./Data%20Science%20Course/python_basics/) | 18 introductory notebooks covering Python syntax, data structures, functions, file handling and OOP |
-| [Coders of Delhi – Project 1](./Data%20Science%20Course/Coders%20Of%20Delhi%20Proj%201/) | Small JSON-based social-network data exercise: loading, displaying and cleaning user/page records |
+| [`Data Science Course/python_basics/`](./Data%20Science%20Course/python_basics/) | 18 notebooks covering syntax, data structures, functions, file handling and object-oriented programming |
+| [`Data Science Course/Coders Of Delhi Proj 1/`](./Data%20Science%20Course/Coders%20Of%20Delhi%20Proj%201/) | JSON-based social-network data loading, cleaning and deduplication exercise |
 
-## Tools and topics
+## Skills Practised
 
-- Python
-- Jupyter Notebook
-- JSON and file handling
-- Lists, dictionaries, sets and functions
-- Data-quality checks and basic data cleaning
+- Python control flow and core data structures
+- Functions, modules and object-oriented programming
+- JSON loading and basic data-quality checks
+- Duplicate handling in lists and page records
+- Jupyter notebook-based explanation and documentation
 
-## How to explore
+## Recent Quality Improvements
 
-Start with the Python basics folder if you want to follow the introductory exercises in sequence. The Coders of Delhi exercise uses a small illustrative dataset with users, friend connections and liked pages.
+- Duplicate page cleanup now occurs before the data-cleaning function returns.
+- Friend deduplication preserves original order.
+- Notebook output was cleared so fresh reruns create reproducible, inspectable results.
 
-## Current scope and limitations
+## How to Explore
 
-This repository currently demonstrates learning exercises and an introductory data-cleaning project. It should not be interpreted as a collection of advanced or production-ready Data Science systems.
+Start with the Python basics notebooks, then open the Coders of Delhi exercise. The illustrative dataset contains user records, friend connections and liked pages.
 
-The data-cleaning notebook has been updated so duplicate-page cleanup runs before the function returns. Friend de-duplication also preserves the original order. The previous cell output was cleared; rerun the notebook to generate fresh output from the corrected code.
+## Scope
 
-## Planned improvements
+This repository demonstrates learning exercises rather than a production data platform or benchmarked ML system.
 
-- Add project-level documentation and clearer notebook introductions.
-- Fix and test the data-cleaning workflow.
+## Planned Improvements
+
+- Add concise project introductions and outputs to each major notebook.
 - Add Pandas-based exploratory data analysis and statistical analysis projects.
-- Document datasets, methodology, results and limitations.
-- Add reproducible dependency instructions for projects that need external packages.
+- Document dataset sources, licences, assumptions and limitations.
+- Pin dependency versions and add a reproducible setup environment.
+- Add tests for data-cleaning and transformation logic.
+
+## Tools
+
+Python, Jupyter Notebook, NumPy, Pandas, Matplotlib and JSON
